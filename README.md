@@ -1,5 +1,8 @@
 # mentor-mode
 
+[![portable](https://github.com/sefermavi4243-droid/mentor-mode/actions/workflows/portable.yml/badge.svg)](https://github.com/sefermavi4243-droid/mentor-mode/actions/workflows/portable.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Your coding agent, but it refuses to do your homework.**
 
 `mentor-mode` turns Claude Code into a mentor. It reads your code, runs your tests and asks
