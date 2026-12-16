@@ -4,6 +4,26 @@
   "private": true,
   "description": "Turns your coding agent into a mentor: it teaches with a hint ladder and is blocked from writing your code.",
   "license": "MIT",
+  "author": "sefermavi4243-droid",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sefermavi4243-droid/mentor-mode.git"
+  },
+  "homepage": "https://github.com/sefermavi4243-droid/mentor-mode#readme",
+  "bugs": {
+    "url": "https://github.com/sefermavi4243-droid/mentor-mode/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "learning",
+    "education",
+    "mentor",
+    "socratic"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
   "type": "module",
   "scripts": {
     "build:portable": "node --experimental-strip-types --no-warnings scripts/build-portable.ts",
