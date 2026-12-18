@@ -2,6 +2,18 @@
 
 All notable changes to mentor-mode are listed here.
 
+## Unreleased
+
+### Added
+- Contributing guide, issue templates and a pull request template.
+- CI check that `portable/AGENTS.md` stays in sync with `hooks/teaching.ts`.
+- Security policy for reporting write guard bypasses.
+- Dependabot updates for GitHub Actions.
+- `.editorconfig`, CI and license badges, and repository metadata in `package.json`.
+
+### Changed
+- CI runs with a read-only token and cancels superseded runs.
+
 ## 0.1.0 - 2026-10-20
 
 ### Added
